@@ -146,9 +146,9 @@ const defaultLetters = [
         title: "16 Days To Go: Goodbye November!",
         quote: "Tomorrow is your birthday month!",
         salutation: "My Sunshine,",
-        body: "November is coming to an end, which means tomorrow begins DECEMBER—your official birthday month! Get ready for holiday lights, cozy sweaters, and all the birthday treats.",
+        body: "So today is the last day of Novenber 🥹❤️ kal se December start, mere baby ka birthmonth - the best month of the year. 🎂🎀✨❤️\n\n\Baby this letter is to apologize you for anything I did wrong in the last eight months, in letters, words or actions, I am sorry lala. 🥺❤️🫂\n\n\Just remember I love you baby. ❤️😘\n\n\And you don't know how exicted I am for mere baby ka Happy Birthday. 😭❤️🎂🥰\n\n\Happy Birthday Baby in Advance. ❤️🎉💋♾️",
         signature: "Ready for celebration",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC07945.enc"
     },
     {
         dayNumber: 15,
