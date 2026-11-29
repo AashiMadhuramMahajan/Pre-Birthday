@@ -136,9 +136,9 @@ const defaultLetters = [
         title: "17 Days To Go: You Are So Stunning",
         quote: "Inside and out, you take my breath away.",
         salutation: "My Gorgeous Fiancée,",
-        body: "Just a gentle reminder today in case you haven't looked in the mirror yet: you are drop-dead gorgeous. Your elegance and natural glow leave me speechless.",
+        body: "Chand bhi thasu sharma jasse esso rup sajilo sa 🌙❤️😍, meri sundar si Patni Jiii ko describe kar sake esse toh koi shabh hi nahi hai dictionary mein. My Gorgeous, stunning, sexiest, beautiful, elegant, kind {best thing} wife. 🥹❤️💋\n\n\Yeh letter nahi hai yeh meri cute si Patni Jii ka description hai. 💗 My baby is perfect from head to toe. 😘❤️ Starting from the third most beautiful thing her eyes 👀✨ [Yasss third… because I don’t have words to describe the beauty of the best two… Her Heart and Her Soul]. ❤️🥹\n\n\Toh hua yeh Madam Jii ki after trying very hard on 27th and 28th of March, finally 29th ko mene mere baby ki eyes dekhi, and then you know, Aakhein dekhi toh me dekhta rah gaya.. 🥹😍❤️\n\n\Toh baby me saare parts ki toh tarif nahi kar sakta hun in the letter for the reason you should know. Hehe.. 😏🙈 But jab aapki aakhon se bachne ki koshish kari toh aapke cute se dimples me fas gaya hayyyyyy 😘❤️🥰. I just can’t explain..\n\n\Woh do sundar sundar ear piercings 💕… woh nathni meri baby ki sundar si long and sharp nose pe hayyy.. 😍💋 Those brown hairs… 🤎 the neckline and do not forget wo sharp jawline ummmhhhhaa.. 😘🔥 I just love you… ❤️\n\n\Woh gungroo wali payals 🥹💗, aapki sundar si hassi 😍, aapki pyaari si awaz.. especially jab aap Kanha bolte ho… My dil goes Ummmmmm…. 🥹🦚❤️\n\n\Baby one more thing that you should remember essa koi letter nahi hai jo meri Patni Jiii ko describe Kar sakta ho, Toh baby me aapko woh bol deta hun jo sabse accha hai, sabse pyara hai, mere pran hai, mere Bhagwan hai, jo mere liye mere krishn hai woh hi meri liye aap ho. 🙏🏻❤️🥹\n\n\I love you baby so, so, so much. 😘💋 Aap Krishn ho jao mere, me aapka bhakt ho jata hun… 🦚🙏🏻❤️\n\n\You are just… sooooo Stunning 😍❤️💍♾️",
         signature: "Truly enchanted",
-        photoUrl: ""
+        photoUrl: "Photos\\Stunning.enc"
     },
     {
         dayNumber: 16,
