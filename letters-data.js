@@ -164,11 +164,11 @@ const defaultLetters = [
         dayNumber: 14,
         dateStr: "Dec 02",
         title: "14 Days To Go: Two Weeks to the Big Day",
-        quote: "Two weeks until December 16th!",
+        quote: "Two weeks until December 16th! - Hayyyyy, I can't wait to celebrate you.",
         salutation: "My Treasure,",
-        body: "Exactly two weeks to go! I find myself daydreaming about our future together and all the birthdays we will celebrate as husband and wife.",
+        body: "We already completed halfway through the journey yesterday to the second half, in december. 🥹❤️\n\n\And we are officially just 2 weeks away. 😭🎂🎀\n\n\So that means next to next Wednesday is my baby's Happy Birthday. 🥰❤️🎉\n\n\I Love You Baby. 😘💋\n\n\Thank You baby for everything, Forever Grateful for You. 🫂❤️♾️",
         signature: "Dreaming of our future",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC08122.enc"
     },
     {
         dayNumber: 13,
