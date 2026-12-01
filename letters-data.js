@@ -156,9 +156,9 @@ const defaultLetters = [
         title: "15 Days To Go: Welcome to December!",
         quote: "Halfway through our countdown, my love!",
         salutation: "My Dearest,",
-        body: "Happy December 1st! We are officially halfway through our countdown—15 days left. December belongs to you, and I intend to make every single day of it magical for you.",
+        body: "Happy December 1st! 🥹❤️ We are officially halfway through our countdown—15 days left. 🎂🎀\n\n\Happy birth day month baby I love you, ❤️😘 second attempt of writing this letter and its special because I am writing it with the Holy pen that is gifted to myself by my Dearest Wife.. 🥹💗 Thank You Baby! ❤️🫂\n\n\Once again Happy Birth Month Darling Jiii! 🎉🎂💋\n\n\- Yasss I am very exicted because its finally the best month of the year - its December. 🥳❤️✨ I Love You! 😘💕\n\n\and I would like to spend this beautiful month thanking you for everything. 🥹❤️🫶🏻\n\n\I Love You! ❤️♾️💍",
         signature: "With all my love",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC07900.enc"
     },
     {
         dayNumber: 14,
