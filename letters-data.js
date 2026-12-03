@@ -173,12 +173,12 @@ const defaultLetters = [
     {
         dayNumber: 13,
         dateStr: "Dec 03",
-        title: "13 Days To Go: Our Cozy Nights",
-        quote: "My favorite spot on earth is next to you.",
+        title: "13 Days To Go: My Pride",
+        quote: "My bestest Patni Jiii - the perfect woman",
         salutation: "My Sweetheart,",
-        body: "Whether we are out exploring or curled up watching movies under a blanket, doing nothing with you is better than doing anything with anyone else.",
+        body: "You don't know how proud I am on you baby. 🥹❤️ Haa wese toh mera baby ekdum chotu baby hai 🐣💕 but, still badi badi cheeze handle kar leta hai all alone (you don't need to, aab aapke pass aapka pati hai) 🫂❤️, Smart bhi hai mera baby and at the same time innocent bhi hai. 🥰✨ Meko chillata bhi hai and meko bohot saara pamper bhi karta hai. 😘🙈\n\n\But most important is mera baby bohot resposible hai, har cheez ka dhyan rakh leta hai. 🥹❤️🫶🏻\n\n\I love you baby and know this I am so proud of you always. ❤️♾️\n\n\My Heart! 💗 My Love! 💋 My Wife! 💍❤️",
         signature: "Snuggled with love",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC08171.enc"
     },
     {
         dayNumber: 12,
