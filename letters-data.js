@@ -186,9 +186,9 @@ const defaultLetters = [
         title: "12 Days To Go: A Dozen Days Left!",
         quote: "12 days until the sweetest birthday celebration.",
         salutation: "Darling,",
-        body: "A dozen days! Think of this note as a dozen virtual roses delivered straight into your heart. You deserve all the blossoms in the world. The days are flying by, and every morning I wake up counting down closer to treating you like royalty on your birthday.",
+        body: "A dozen days! 🥹❤️ The days are flying by, and every morning I wake up counting down closer to treating you like royalty on your birthday. 👑💖\n\n\Think you these 12 days like 12 bigggggg bouquets of beautiful Red Rosessss. 💐🌹❤️😍\n\n\I love you 12 Trillion... 🥰💋♾️\n\n\Can't wait Patni Jiiii .... 😭❤️🎂💍",
         signature: "All my devotion",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC08025.enc"
     },
     {
         dayNumber: 11,
