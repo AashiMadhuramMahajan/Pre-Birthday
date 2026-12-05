@@ -206,9 +206,9 @@ const defaultLetters = [
         title: "10 Days To Go: Single Digits Tomorrow!",
         quote: "The final stretch has officially begun.",
         salutation: "My Queen,",
-        body: "Just 10 days remaining! We are entering the homestretch. I hope you're feeling as cherished as you truly are, because my heart is full to bursting.",
+        body: "Just 10 days remaining! ❤️ Its almost the time to celebrate the most beautiful birthday of the most beautiful Madam Jiii. 👑🎂💖\n\n\I can't wait lala.. 🥹😘 wese mene koi surprise to plan nahi kiya hai baby aapke liye sorry but, I love you and I want your day to be very special. ❤️🎀✨\n\n\I love you! 😘 Jo gift aapne diya utna toh nahi kar sakta me aapke liye but me promise karta hun mera best karunga aapke liye.. 🥺❤️🫂💐♾️",
         signature: "Counting down closely",
-        photoUrl: ""
+        photoUrl: "Photos\\IMG_0085.enc"
     },
     {
         dayNumber: 9,
