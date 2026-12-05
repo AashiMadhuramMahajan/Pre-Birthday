@@ -196,9 +196,9 @@ const defaultLetters = [
         title: "11 Days To Go: How You Believe in Me",
         quote: "Your belief in me gives me wings.",
         salutation: "My Anchor,",
-        body: "Whenever self-doubt creeps in, you remind me who I am. Having your love makes me feel invincible. Thank you for always building me up.",
+        body: "I love you baby, ❤️🥹 thank you for believing in me. 🫂❤️ In situations when I am low just aapka itna khena ki .....my husband can do it aapko nahi pata hai abhi.... 🥺💗 that gives me so much confidence, I can't tell you. ❤️✨\n\n\And only because you trust me and said Google me ho jayega, I started working on Resume.. thoda time lagega okkk... 🥰❤️ I love you! 😘\n\n\and sorry iss topic pe mene aapke upar gussa kiya.. 🥺 but please baby next time agar me kissi cheez ke liye gussa karun to yeh mat bolna ki aab me kabhi nahi bounlgi pleeeease.. 🥹❤️ aap nahi bologe toh kon bolega baby.. Aap meko confidence nahi doge toh kon dega baby.. 🫂💗\n\n\I love you!!! ❤️♾️ Sorry for my mistakes but me aapko aapna Krishn manta hun na lala toh bhagwan ke jesse bada dil rakh ke maaf kar do na please... 🙏🏻🥺❤️\n\n\Me aaply tab hi karunga when you say ok... Waiting for You! 🥹💕\n\n\I love You! ❤️😘💍",
         signature: "Proud to be yours",
-        photoUrl: ""
+        photoUrl: "Photos\\IMG_0368.enc"
     },
     {
         dayNumber: 10,
