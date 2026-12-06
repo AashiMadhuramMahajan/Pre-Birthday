@@ -216,7 +216,7 @@ const defaultLetters = [
         title: "9 Days To Go: In Single Digits Now",
         quote: "9 days to go! The excitement is real.",
         salutation: "My Angel,",
-        body: "Its getting difficult now baby 🥹❤️ just 9 days to go,for my baby ka Happy Birthday.... 🎂🎀💗\n\n\9..8..7..6..5..4..3..2..1.... ⏳🥁\n\n\And Yayyyyyyyy mere baby ka Happy Birthday.. 😭❤️🎉🥳\n\n\I Love You Baby.. 😘💋❤️ waiting for your big day with all the exictment in the world! 🥹💐👑♾️",
+        body: "Its getting difficult now baby 🥹❤️ just 9 days to go,for my baby ka Happy Birthday.... 🎂🎀💗\n\n\ 9..8..7..6..5..4..3..2..1.... ⏳🥁\n\n\And Yayyyyyyyy mere baby ka Happy Birthday.. 😭❤️🎉🥳\n\n\I Love You Baby.. 😘💋❤️ waiting for your big day with all the exictment in the world! 🥹💐👑♾️",
         signature: "With starry eyes 🤩",
         photoUrl: "Photos\\IMG_0093.enc"
     },
