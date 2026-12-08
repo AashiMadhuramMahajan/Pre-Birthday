@@ -224,11 +224,11 @@ const defaultLetters = [
         dayNumber: 8,
         dateStr: "Dec 08",
         title: "8 Days To Go: You Make Life Sweet",
-        quote: "Like sugar in morning coffee, you sweeten everything.",
+        quote: "Like sugar in morning tea, you sweeten everything.",
         salutation: "My Sweetest One,",
-        body: "Everything is simply better with you around. Food tastes better, songs sound prettier, and every sunset looks more colorful when I'm looking at it by your side.",
+        body: "Yeh aapki kucchu pucchu wali batain, aapko kya bataun baby aapse baat karte karte sabh kuch ittu sweet lagta hai, khana meetha lagta hai, gaane (romantic) wala real lagta hai. I Love You Baby! You make my Life Sweet.",
         signature: "Sweet on you always",
-        photoUrl: ""
+        photoUrl: "Photos\\IMG_0311.enc"
     },
     {
         dayNumber: 7,
