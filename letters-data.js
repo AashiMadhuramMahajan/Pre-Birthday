@@ -238,7 +238,7 @@ const defaultLetters = [
         salutation: "My Love,",
         body: "I love you baby 💓\n\n\Just one week to go 😁 for my baby ka birthday 🎉🥳🎂\n\n\Next Wednesday mere baby ka Happy Birthday 🎂 aane wala hai 😁💕\n\n\Happy Birthday dear madam ji 🥳 in Advance 🥳🎁",
         signature: "Your eager fiancé",
-        photoUrl: "Photos\\7H8A9897.enc"
+        photoUrl: "Photos\\DSC07922.enc"
     },
     {
         dayNumber: 6,
@@ -246,9 +246,9 @@ const defaultLetters = [
         title: "6 Days To Go: Growing Together",
         quote: "Every day with you is a new chapter I love reading.",
         salutation: "My Partner in Everything,",
-        body: "I love seeing how we grow together as a team. We lift each other up, solve problems hand in hand, and create such a safe, loving bond. Here's to us.",
+        body: "I love seeing how we grow together as a team 🥹❤️ yess baby a team you heard it right. 🫶🏻💗 We lift each other up (mostly my madam jii lift me, remember I am the lucky one) 🥰❤️, and create such a safe, loving bond. 🫂💕\n\n\Here's to my baby ka happiest birthday. 🎂🎉👑❤️😘♾️",
         signature: "Hand in hand",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC07934.enc"
     },
     {
         dayNumber: 5,
