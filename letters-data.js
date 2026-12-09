@@ -236,9 +236,9 @@ const defaultLetters = [
         title: "7 Days To Go: Exactly One Week Left!",
         quote: "Seven days! The final countdown week begins.",
         salutation: "My Love,",
-        body: "Only one week remaining! 7 little days until your birthday arrives. I can hardly contain my excitement to celebrate the most wonderful woman on earth.",
+        body: "I love you baby 💓\n\n\Just one week to go 😁 for my baby ka birthday 🎉🥳🎂\n\n\Next Wednesday mere baby ka Happy Birthday 🎂 aane wala hai 😁💕\n\n\Happy Birthday dear madam ji 🥳 in Advance 🥳🎁",
         signature: "Your eager fiancé",
-        photoUrl: ""
+        photoUrl: "Photos\\7H8A9897.enc"
     },
     {
         dayNumber: 6,
