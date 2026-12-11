@@ -256,9 +256,9 @@ const defaultLetters = [
         title: "5 Days To Go: The Big 5!",
         quote: "Just 5 days until December 16th!",
         salutation: "My Darling Girl,",
-        body: "High five, my love—we are just 5 days away! The countdown is nearly at its finish line, but my love for you is only just beginning to grow.",
+        body: "Baby, We are finally in the last 5 days of the countdown. 🥹💗 Bas ab toh har din excitement aur badhti jaa rahi hai. I can't wait for my favourite person, my cutest little baby, my beautiful Madam Jiii ka Happy Birthday! 👑🎀\n\n\Wese baby, aapko pata hai na ki who are YOU. ❤️ The person who makes me smile, who pampers me, who scolds me when needed, who believes in me even when I don't believe in myself. My best friend, my Radha Rani Jii, my Patni Jii. 🥹🦚\n\n\Bas 5 more days and then it's officially my baby's dayyyyy!!! 🥳🎂 I wish I could make you feel as special as you make me feel every single day.\n\n\I LOVE YOU SOOOOO MUCH, BABY! ❤️😘\n\n\My Wife ❤️ My Life ❤️ My Forever ♾️💍",
         signature: "So deeply yours",
-        photoUrl: ""
+        photoUrl: "Photos\\IMG_E9971.enc"
     },
     {
         dayNumber: 4,
