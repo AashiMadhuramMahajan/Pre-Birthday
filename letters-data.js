@@ -266,9 +266,9 @@ const defaultLetters = [
         title: "4 Days To Go: 96 Hours of Anticipation",
         quote: "Almost there, my sweetest heart.",
         salutation: "My Forever Love,",
-        body: "Four days left! I want you to pamper yourself, relax, and know that you are loved unconditionally and deeply by me every second of every day.",
+        body: "Hayyyyy, my baby ka birthday is getting so close now. 🥹💕 December 16th is special because on this day my favourite person came into this world. ❤️\n\n\Baby, I wish I could show you how happy your existence makes me.\n\n\IAapko pata hai baby, I don't just want to celebrate your birthday. I want to celebrate YOU. Your beautiful heart 💗.\n\n\I hope these coming days remind you how loved you are, how precious you are, and how much you mean to your husband. Aapko pata hai na, aapka pati is your biggest fan! Hehe. 😘👑🌹\n\n\I LOVE YOU BABY, SO, SO, SO MUCH! ❤️\n\n\My Radha Rani Jii ❤️ My Patni Jiiii ❤️ My Forever ♾️💍",
         signature: "Pampering you in spirit",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC07889.enc"
     },
     {
         dayNumber: 3,
