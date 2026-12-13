@@ -276,7 +276,7 @@ const defaultLetters = [
         title: "3 Days To Go: Three Words: I Love You",
         quote: "3 days left and three words that say it all.",
         salutation: "My Everything,",
-        body: "Basssss 3 din bacche hai mere Don ke birthday ke liye!!! 😭❤️🎂👑\n\n\Soccha toh tha ki sirf 3 words I love you kaffi honge, par Madam Jiii sirf meri premika toh nahi hai.. 🥹💕 meri Madam Jii toh meri.. Patni Jii hai, meri Radha Rani Jii hai, meri Best Friend hai.. ❤️🦚🫂\n\n\Toh 3 words kya puri dictionary bhi mere emotions express nahi kar sakte aapke liye.... 🥹❤️📖♾️\n\n\I Love You Baby! 😘💋 Meri Darling Jii ka Happy Birthday is already here in just 3 days. 😭🎀🎉\n\n\Thank You baby for everything. 🥹❤️ So exicted to be your Husband... 💍🥰 so exicted to celebrate your birthday! 🎂🌹❤️\n\n\Dear Fiancée... 💌😘❤️",
+        body: "Basssss 3 din bacche hai mere Don ke birthday ke liye!!! ❤️🎂👑\n\n\Soccha toh tha ki sirf 3 words I love you kaffi honge, par Madam Jiii sirf meri premika toh nahi hai.. 🥹💕 meri Madam Jii toh meri.. Patni Jii hai, meri Radha Rani Jii hai, meri Best Friend hai.. ❤️🦚🫂\n\n\Toh 3 words kya puri dictionary bhi mere emotions express nahi kar sakte aapke liye.... 🥹❤️📖♾️\n\n\I Love You Baby! 😘💋 Meri Darling Jii ka Happy Birthday is already here in just 3 days. 🎀🎉\n\n\Thank You baby for everything. 🥹❤️ So exicted to be your Husband... 💍🥰 so exicted to celebrate your birthday! 🎂🌹❤️\n\n\Dear Fiancée... 💌😘❤️",
         signature: "With all my passion",
         photoUrl: "Photos\\DSC07959.enc"
     },
