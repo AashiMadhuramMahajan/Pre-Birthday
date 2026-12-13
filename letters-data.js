@@ -258,7 +258,7 @@ const defaultLetters = [
         salutation: "My Darling Girl,",
         body: "Baby, We are finally in the last 5 days of the countdown. 🥹💗 Bas ab toh har din excitement aur badhti jaa rahi hai. I can't wait for my favourite person, my cutest little baby, my beautiful Madam Jiii ka Happy Birthday! 👑🎀\n\n\Wese baby, aapko pata hai na ki who are YOU. ❤️ The person who makes me smile, who pampers me, who scolds me when needed, who believes in me even when I don't believe in myself. My best friend, my Radha Rani Jii, my Patni Jii. 🥹🦚\n\n\Bas 5 more days and then it's officially my baby's dayyyyy!!! 🥳🎂 I wish I could make you feel as special as you make me feel every single day.\n\n\I LOVE YOU SOOOOO MUCH, BABY! ❤️😘\n\n\My Wife ❤️ My Life ❤️ My Forever ♾️💍",
         signature: "So deeply yours",
-        photoUrl: "Photos\\IMG_E9971.enc"
+        photoUrl: "Photos\\DSC08166.enc"
     },
     {
         dayNumber: 4,
@@ -268,7 +268,7 @@ const defaultLetters = [
         salutation: "My Forever Love,",
         body: "Hayyyyy, my baby ka birthday is getting so close now. 🥹💕 December 16th is special because on this day my favourite person came into this world. ❤️\n\n\Baby, I wish I could show you how happy your existence makes me.\n\n\IAapko pata hai baby, I don't just want to celebrate your birthday. I want to celebrate YOU. Your beautiful heart 💗.\n\n\I hope these coming days remind you how loved you are, how precious you are, and how much you mean to your husband. Aapko pata hai na, aapka pati is your biggest fan! Hehe. 😘👑🌹\n\n\I LOVE YOU BABY, SO, SO, SO MUCH! ❤️\n\n\My Radha Rani Jii ❤️ My Patni Jiiii ❤️ My Forever ♾️💍",
         signature: "Pampering you in spirit",
-        photoUrl: "Photos\\DSC07889.enc"
+        photoUrl: "Photos\\DSC08027.enc"
     },
     {
         dayNumber: 3,
@@ -278,7 +278,7 @@ const defaultLetters = [
         salutation: "My Everything,",
         body: "Three days left. Three simple words that will never grow old: I love you. More today than yesterday, and even more tomorrow.",
         signature: "With all my passion",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC07959.enc"
     },
     {
         dayNumber: 2,
@@ -288,7 +288,7 @@ const defaultLetters = [
         salutation: "My Soulmate,",
         body: "Only two days until the calendar says December 16! The birthday vibes are officially in full effect. Get ready for an unforgettable year ahead.",
         signature: "Buzzing with excitement",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC07918.enc"
     },
     {
         dayNumber: 1,
@@ -298,7 +298,7 @@ const defaultLetters = [
         salutation: "My Bride-to-Be,",
         body: "Tomorrow is December 16! 30 days of countdown have brought us right to the eve of your birthday.\n\nTonight when you close your eyes, know that you are the greatest thing that has ever happened to me. Tomorrow morning, we celebrate YOU!",
         signature: "Waiting eagerly for midnight",
-        photoUrl: ""
+        photoUrl: "Photos\\DSC07917.enc"
     },
     {
         dayNumber: 0,
@@ -308,6 +308,6 @@ const defaultLetters = [
         salutation: "Happy Birthday, My Whole World!",
         body: "THE DAY IS FINALLY HERE! HAPPY BIRTHDAY!\n\nToday, December 16th, is the day the love of my life was born. I thank the universe every day for bringing you into this world and into my arms.\n\nYou are my best friend, my soulmate, my dream come true, and the most stunning fiancée anyone could ever ask for. I promise to spend every day of this year making sure you feel as loved, cherished, respected, and happy as you make me.\n\nMay this new year of your life be filled with laughter, boundless joy, wild dreams fulfilled, and so much romance.\n\nI love you to infinity and back. Happy Birthday!",
         signature: "Forever & Always, Your Devoted Fiancé ❤️",
-        photoUrl: ""
+        photoUrl: "Photos\\IMG_0321.enc"
     }
 ];
