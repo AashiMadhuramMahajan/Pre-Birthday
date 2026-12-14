@@ -286,7 +286,7 @@ const defaultLetters = [
         title: "2 Days To Go: The Final 48 Hours",
         quote: "Two days! Can you feel the excitement in the air?",
         salutation: "My Soulmate,",
-        body: "Only two days until the calendar says December 16! The birthday vibes are officially in full effect. Get ready for an unforgettable year ahead.",
+        body: "Yayyyyyy baby 💖 just 2 din aur then mere baby ka birthday 🥳🎂🎉 \n\n\Happiest birthday dear friend ohhh sorry My Dearest Best Friend 💝💞💖🥰\n\n\I love you baby 😚 \n\I can hardly contain my excitement 🥳\n\n\I just pray to Narayan ji 💝🙏 to keep you happy 😊 smiling 😁 and healthy 🫰🏻🤞🏻\n\n\Happiest Birthday Darling ji once again in advance 💖\n\n\I love you 💗\n\My cutie pie 🤩 \n\My Radha Rani Ji 💖 \n\My dearest Patni ji 💝",
         signature: "Buzzing with excitement",
         photoUrl: "Photos\\DSC07918.enc"
     },
