@@ -296,7 +296,7 @@ const defaultLetters = [
         title: "1 Day To Go: Tomorrow Is Your Birthday!",
         quote: "Tomorrow, my love! Tomorrow the world celebrates you!",
         salutation: "My Bride-to-Be,",
-        body: "Tomorrow is December 16! 30 days of countdown have brought us right to the eve of your birthday.\n\nTonight when you close your eyes, know that you are the greatest thing that has ever happened to me. Tomorrow morning, we celebrate YOU!",
+        body: "Tomorrow is December 16! 30 days of countdown have brought us right to the eve of your birthday.\n\nFinally 😁 Darling ji 😘 just one day 😮‍💨 kitna wait karwaya madam ji aapne mere se... 🥺\n\I love you 💕 \n\n\No words to express.. I just hope that Tommorow be the best and the happiest birthday till date for you... I pray that you baby are so happy 😊 healthy and smiling 😁 \n\n\I love you baby ❤️ \n\Aapka chotu sa husband💖",
         signature: "Waiting eagerly for midnight",
         photoUrl: "Photos\\DSC07917.enc"
     },
