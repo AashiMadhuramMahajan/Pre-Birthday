@@ -164,14 +164,25 @@ function updateClockAndHeader() {
     }
 
     // If it's Dec 16 or past
-    if (activeDayNum === 0 || (now.getMonth() === 11 && now.getDate() === 16)) {
-        daysEl.textContent = '00';
-        hoursEl.textContent = '00';
-        minsEl.textContent = '00';
-        secsEl.textContent = '00';
-        milestoneText.textContent = "🎉 IT'S YOUR BIRTHDAY TODAY! 🎉";
-        milestoneIcon.textContent = "🎂";
-        return;
+    if (
+    activeDayNum === 0 ||
+    (
+        now.getMonth() === 11 &&
+        now.getDate() === 16 &&
+        now.getHours() >= 18 &&
+        (
+            now.getHours() > 18 ||
+            now.getMinutes() >= 7
+        )
+    )
+    ) {
+    daysEl.textContent = '00';
+    hoursEl.textContent = '00';
+    minsEl.textContent = '00';
+    secsEl.textContent = '00';
+    milestoneText.textContent = "🎉 IT'S YOUR BIRTHDAY TODAY! 🎉";
+    milestoneIcon.textContent = "🎂";
+    return;
     }
 
     const diff = bday - now;
