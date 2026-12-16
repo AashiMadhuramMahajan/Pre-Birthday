@@ -306,7 +306,7 @@ const defaultLetters = [
         title: "🎉 HAPPY BIRTHDAY MY BEAUTIFUL FIANCÉE! 🎉",
         quote: "Today is YOUR day! Happy Birthday, my love!",
         salutation: "Happy Birthday, My Whole World!",
-        body: "THE DAY IS FINALLY HERE! HAPPY BIRTHDAY!\n\nToday, December 16th, is the day the love of my life was born. I thank the universe every day for bringing you into this world and into my arms.\n\nYou are my best friend, my soulmate, my dream come true, and the most stunning fiancée anyone could ever ask for. I promise to spend every day of this year making sure you feel as loved, cherished, respected, and happy as you make me.\n\nMay this new year of your life be filled with laughter, boundless joy, wild dreams fulfilled, and so much romance.\n\nI love you to infinity and back. Happy Birthday!",
+        body: "THE DAY IS FINALLY HERE! HAPPY BIRTHDAY! 🎉🎂❤️\n\nToday, December 16th, is the day the love of my life was born. I thank the universe every day for bringing you into this world and into my arms. 🌍✨💗\n\nYou are my best friend, my soulmate, my dream come true, and the most stunning fiancée anyone could ever ask for. 🥹💍❤️ I promise to spend every day of this year making sure you feel as loved, cherished, respected, and happy as you make me. 🫶🏻😘\n\nMay this new year of your life be filled with laughter, boundless joy, wild dreams fulfilled, and so much romance. 🌸🥂💫💕\n\nI love you to infinity and back. ♾️❤️😘 Happy Birthday 🎂🎁💖",
         signature: "Forever & Always, Your Devoted Fiancé ❤️",
         photoUrl: "Photos\\IMG_0321.enc"
     }
